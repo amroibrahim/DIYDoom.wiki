@@ -16,7 +16,7 @@ So what makes a tree data-structure special? Let's think a bit and clarify a few
 So a binary tree has a parent node and two branches, a left and right child. Every time you look at a node you get the option to either traverse the left or the right child. It is as simple as that.  
 
 A simple tree would look like!  
-![Simple Tree](https://github.com/amroibrahim/DIYDoom/blob/master/img/simpletree.PNG) 
+![Simple Tree](https://github.com/amroibrahim/DIYDoom/blob/Week006/img/simpletree.PNG) 
 
 and in code
 
@@ -77,11 +77,11 @@ We first pass the root of the tree (the root node) to the function and then do t
 Let's give a quick search example.  
 Given this tree  
 
-![BSP Sample](https://github.com/amroibrahim/DIYDoom/blob/master/img/bsptree.PNG) 
+![BSP Sample](https://github.com/amroibrahim/DIYDoom/blob/Week006/img/bsptree.PNG) 
   
 Searching for the value 30 using the above algorithm could be visualized like this:
 
-![BSP Sample](https://github.com/amroibrahim/DIYDoom/blob/master/img/treesearch.gif) 
+![BSP Sample](https://github.com/amroibrahim/DIYDoom/blob/Week006/img/treesearch.gif) 
 
 That was straight forward!  
 Now let's get this a little complex.  
