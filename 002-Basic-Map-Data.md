@@ -258,12 +258,14 @@ Now let’s update the main function and see if things run, oh I want to load th
 Now let’s run this! Wow! lots of cool number, but are they correct? Let’s check!  
 let’s see if slade can help us here again.
   
-We can locate the map in the slade menu and look at the lumps details, let’s compare numbers.
-![Vertex](../img/vertex.PNG)  
+We can locate the map in the slade menu and look at the lumps details, let’s compare numbers.  
+
+![Vertex](https://github.com/amroibrahim/DIYDoom/blob/Week002/imgvertex.PNG)  
   
 Looks good!
-What about the Linedef?
-![Linedef](../img/linedef.PNG)  
+What about the Linedef?  
+
+![Linedef](https://github.com/amroibrahim/DIYDoom/blob/Week002/imglinedef.PNG)  
   
 I have also added this enum mostly we will try to utilize this when we try to draw the map.
 
